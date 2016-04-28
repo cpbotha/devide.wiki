@@ -6,4 +6,4 @@ Filters.imageGaussianSmooth performs a straight-forward Gaussian smoothing (also
 
 When you use these with VTK data, for example the output of a vtiRDR, you have to use a VTKtoITK conversion module. To visualise the output, you need to convert back to VTK data by making use of an ITKtoVTK module. However, if you're planning to use the output in an ITK filter, for example the !demonsRegistration, you don't need an ITKtoVTK conversion module at the output. The figure below shows an example of this:
 
-![http://devide.googlecode.com/svn/wiki/help_images/smoothing_ex_dvn.png](http://devide.googlecode.com/svn/wiki/help_images/smoothing_ex_dvn.png)
+[[help_images/smoothing_ex_dvn.png]]
