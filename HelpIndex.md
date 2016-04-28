@@ -6,6 +6,6 @@ The software was designed for the rapid prototyping and testing of visualisation
 
 DeVIDE is available as open source under the terms of the new BSD license.  Binaries are usually made available for the Windows and Linux platforms.
 
-The main website of this software is at http://visualisation.tudelft.nl/Projects/DeVIDE .
+The main website of this software is at https://github.com/cpbotha/devide - it used to be http://visualisation.tudelft.nl/Projects/DeVIDE but then we left the TU (as friends).
 
 This manual is in a perpetual state of being under heavy construction. The [Graph Editor](HelpGraphEditor.md) and [Useful Patterns](HelpUsefulPatterns.md) sections are especially useful and should be read before you start working with the software.
