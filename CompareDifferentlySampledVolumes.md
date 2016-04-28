@@ -6,7 +6,7 @@ You can use this generally to resample any volume onto the same grid as another 
 
 # The example network
 
-![http://devide.googlecode.com/svn/wiki/help_images/combine_differently_sampled_fields.png](http://devide.googlecode.com/svn/wiki/help_images/combine_differently_sampled_fields.png)
+[[help_images/combine_differently_sampled_fields.png]]
 
 We combine both meshes with an appendPolyData, then turn that into a distance field too so that we can give it to the image reslicers as an example of the output extent, origin and spacing that we want. We could have been less lazy, and just calculated this based on the bounds of the two separate distance fields.
 

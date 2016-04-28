@@ -10,7 +10,7 @@ The illustration is slightly out of date, but the principle still holds and shou
 
 The figure below shows how to perform interactive probing and warping (advection) with DeVIDE:
 
-![http://devide.googlecode.com/svn/wiki/help_images/probing_and_warping_dvn.png](http://devide.googlecode.com/svn/wiki/help_images/probing_and_warping_dvn.png)
+[[help_images/probing_and_warping_dvn.png]]
 
 The volume data has been loaded with vtkRDR dvm11 and serves as context in the slice3dVWR. In this case, we are using two vector fields, loaded with respectively metaImageRDR dvm7 and dvm11fyi11. Points that have been selected and stored with the slice3dVWR (these can be changed at any time, the network updates interactively) are changed into spherical shells of points by the pointsToSpheres module dvm6ldz6. The output of this module can be connected to the slice3dVWR to view the initial sphere.
 

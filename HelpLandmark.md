@@ -6,7 +6,7 @@ One of the directions of gaze is chosen as the central or reference direction: a
 
 In the next subsections, we will explain how to perform one such registration. This obviously has to be performed for all datasets that you have to register onto the reference dataset. The figure below shows an example DeVIDE network for performing this landmark-based rigid registration. Refer to it during the following explanation.
 
-![http://devide.googlecode.com/svn/wiki/help_images/landmark_ex_dvn.png](http://devide.googlecode.com/svn/wiki/help_images/landmark_ex_dvn.png)
+[[help_images/landmark_ex_dvn.png]]
 
 # Select source and target points
 Select at least 3, preferably more rigid landmarks that can be accurately localised in all datasets.

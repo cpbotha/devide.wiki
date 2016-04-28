@@ -4,7 +4,7 @@ With the CodeRunner, arbitrary snippets of Python code, using any of the librari
 # An example
 We'll illustrate with an example.  First build up this small network:
 
-![http://devide.googlecode.com/svn/wiki/help_images/coderunner_ex_dvn.png](http://devide.googlecode.com/svn/wiki/help_images/coderunner_ex_dvn.png)
+[[help_images/coderunner_ex_dvn.png]]
 
 Double click on the CodeRunner, causing its View to appear.  The View's top-half consists of an editor component with three tabs: Scratch, Setup and Execute.  Paste the block of code below into the Setup tab:
 
@@ -29,7 +29,7 @@ obj.outputs[0] = tf.GetOutput()
 
 Now click on the "Execute" button at the bottom of the CodeRunner View.  In your [slice3dVWR](HelpSlice3dVWR.md), you should see something looking more or less like the figure below:
 
-![http://devide.googlecode.com/svn/wiki/help_images/coderunner_ex_viewer.png](http://devide.googlecode.com/svn/wiki/help_images/coderunner_ex_viewer.png)
+[[help_images/coderunner_ex_viewer.png]]
 
 Pretty slick eh?
 

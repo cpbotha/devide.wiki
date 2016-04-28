@@ -11,7 +11,7 @@ This chapter will give a brief overview of graph editor usage.
 
 Start by building the network shown in the figure below. First select the "Sources'' category on the top left of the Graph Editor. Drag and drop the "superQuadric'' module from the modules list on the bottom left to the canvas. You should see the "superQuadric'' glyph being created.
 
-![http://devide.googlecode.com/svn/wiki/help_images/ge_samplenetworkb1.png](http://devide.googlecode.com/svn/wiki/help_images/ge_samplenetworkb1.png)
+[[help_images/ge_samplenetworkb1.png]]
 
 Now do the same for the "slice3dVWR'' module in the "Viewers'' category. Note that you can select multiple categories by holding the Shift key and clicking a category (this will select all categories between the previous selected category and your current click) or holding the control key and clicking (this will select the currently clicked module along with any previously selected modules). The module list will contain all modules in all selected categories. The modules are always alphabetically sorted.
 
@@ -27,7 +27,7 @@ The network can be saved by selecting "Save'' from the "File'' menu. The default
 ## Warping the Super Quadric
 The slice3dVWR is a very special DeVIDE module. Because of this, its View/Config interface is non-standard. Right click on the "superQuadric'' glyph and select "View-Config'' to see a more standard user interface (you can also just double-click on the glyph, many users find this to be quicker). This interface is shown in the figure below:
 
-![http://devide.googlecode.com/svn/wiki/help_images/ge_samplenetworkb2.png](http://devide.googlecode.com/svn/wiki/help_images/ge_samplenetworkb2.png)
+[[help_images/ge_samplenetworkb2.png]]
 
 Most module View/Config windows have the set of buttons at the bottom. If you make any changes to any of the module parameters, you have to click on the "Apply'' button (in which case the parameters will be transferred to the underlying logic) or the "Execute'' button, (in which case the new parameters will be transferred to the underlying logic and the module will be asked to re-perform its execution with the modified parameters). Clicking on the "Cancel'' button will undo any changes you've made without applying and close the window.  Clicking on "OK" will apply all changes and close the window.
 
