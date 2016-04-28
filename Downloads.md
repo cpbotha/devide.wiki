@@ -12,12 +12,12 @@ If you're on a platform that there are no binaries for, or you would like a comp
 
 Binaries are available for Windows and Linux, 64 and 32 bit. We highly recommend using the 64 bit binaries if that is at all possible.
 
-| Windows x86 (32bit) |[devide-re-v12.2.7-win32-setup.exe](http://visualisation.tudelft.nl/~cpbotha/files/devide/win32/devide-re-v12.2.7-win32-setup.exe)|196M|
+| Windows x86 (32bit) |[devide-re-v12.2.7-win32-setup.exe](https://vxlabs.com/downloads/devide/win32/devide-re-v12.2.7-win32-setup.exe)|196M|
 |:--------------------|:---------------------------------------------------------------------------------------------------------------------------------|:---|
-| Windows x64 (64bit) installer **recommended on Windows** |[devide-re-v12.2.7-win64-setup.exe](http://visualisation.tudelft.nl/~cpbotha/files/devide/win64/devide-re-v12.2.7-win64-setup.exe)|222M|
-| Windows x64 (64bit) portable ZIP |[devide-re-v12.2.7-win64-portable-zip](http://visualisation.tudelft.nl/~cpbotha/files/devide/win64/devide-re-v12.2.7-win64-portable.zip)|215M|
-| Linux x86 (32bit)   | [devide-re-v12.2.7-lin32.tar.bz2](http://visualisation.tudelft.nl/~cpbotha/files/devide/lin32/devide-re-v12.2.7-lin32.tar.bz2)   |176M|
-| Linux x86\_64 (64bit) **recommended on Linux** | [devide-re-v12.2.7-lin64.tar.bz2](http://visualisation.tudelft.nl/~cpbotha/files/devide/lin64/devide-re-v12.2.7-lin64.tar.bz2)   |186M|
+| Windows x64 (64bit) installer **recommended on Windows** |[devide-re-v12.2.7-win64-setup.exe](https://vxlabs.com/downloads/devide/win64/devide-re-v12.2.7-win64-setup.exe)|222M|
+| Windows x64 (64bit) portable ZIP |[devide-re-v12.2.7-win64-portable-zip](https://vxlabs.com/downloads/devide/win64/devide-re-v12.2.7-win64-portable.zip)|215M|
+| Linux x86 (32bit)   | [devide-re-v12.2.7-lin32.tar.bz2](https://vxlabs.com/downloads/devide/lin32/devide-re-v12.2.7-lin32.tar.bz2)   |176M|
+| Linux x86\_64 (64bit) **recommended on Linux** | [devide-re-v12.2.7-lin64.tar.bz2](https://vxlabs.com/downloads/devide/lin64/devide-re-v12.2.7-lin64.tar.bz2)   |186M|
 
 **NB: While you're downloading, please read the [DeVIDEQuickStart](DeVIDEQuickStart.md) guide!**
 
