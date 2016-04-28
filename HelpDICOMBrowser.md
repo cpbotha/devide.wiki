@@ -4,7 +4,7 @@ With the DeVIDE DICOMBrowser, released with 8.5, you can easily explore collecti
 
 Below a screenshot of the DICOMBrowser GUI is shown:
 
-![http://devide.googlecode.com/svn/wiki/help_images/dicombrowser_ss.png](http://devide.googlecode.com/svn/wiki/help_images/dicombrowser_ss.png)
+[[help_images/dicombrowser_ss.png]]
 
 Also see our introductory YouTube screencast:
 
